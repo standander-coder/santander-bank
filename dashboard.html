@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Santander Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="bank-header">
+        <div class="user-info">
+            <span>Welcome back, <strong id="displayUsername">User</strong> 👋</span>
+            <div class="profile-icon" onclick="location.href='profile.html'">
+                <img id="headerAvatar" src="" alt="" style="display:none; width:100%; height:100%; border-radius:50%; object-fit:cover;">
+                <i class="fa-solid fa-user" id="defaultUserIcon"></i>
+            </div>
+        </div>
+        
+        <div class="hero-3d-card" onclick="location.href='atm_cards.html'">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <div>
+                    <span class="badge-3d"><i class="fa-solid fa-vault"></i> Global Vault & ATM Network</span>
+                    <h3>Cash Reserves Active</h3>
+                    <p>Tap to Order Visa/Mastercard ATM Card</p>
+                    <div class="currency-pills">
+                        <span>$ USD</span><span>€ EUR</span><span>£ GBP</span><span>₦ NGN</span>
+                    </div>
+                </div>
+                <div class="cash-visual-group">
+                    <i class="fa-solid fa-sack-dollar cash-icon-1"></i>
+                    <i class="fa-solid fa-money-bill-wave cash-icon-2"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Clean header with hidden secret edit tap -->
+        <div class="balance-card">
+            <p class="account-type">CHECKINGS BALANCE</p>
+            <h2 id="displayBalance" onclick="editBalance()" title="Secret Balance Editor">$0.00</h2>
+            <p class="account-number">Acc: <span id="displayAccNum">6126803679</span></p>
+            <div class="balance-stats">
+                <div><small>TOTAL CREDIT</small><br><span id="displayCredit">$500.00</span></div>
+                <div><small>TOTAL DEBIT</small><br><span id="displayDebit">$0.00</span></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <h3 class="section-title">Quick Actions</h3>
+        <div class="grid-container">
+            <div class="grid-item" onclick="location.href='transfer.html?type=wire'"><i class="fa-solid fa-arrow-up-right-from-square"></i><span>Wire Transfer</span></div>
+            <div class="grid-item" onclick="location.href='transfer.html?type=local'"><i class="fa-solid fa-building-columns"></i><span>Local Transfer</span></div>
+            <div class="grid-item" onclick="location.href='transfer.html?type=internal'"><i class="fa-solid fa-right-left"></i><span>Internal Transfer</span></div>
+            <div class="grid-item" onclick="location.href='transfer.html?type=crypto'"><i class="fa-brands fa-bitcoin"></i><span>Buy Crypto</span></div>
+            <div class="grid-item" onclick="location.href='transfer.html?type=bills'"><i class="fa-solid fa-file-invoice-dollar"></i><span>Pay Bills</span></div>
+            <div class="grid-item" onclick="location.href='atm_cards.html'"><i class="fa-solid fa-credit-card"></i><span>ATM Card Request</span></div>
+        </div>
+
+        <h3 class="section-title" style="margin-top: 20px;">Wallet & Security</h3>
+        <div class="grid-container">
+            <div class="grid-item" onclick="location.href='wallet.html'"><i class="fa-solid fa-wallet"></i><span>Wallet & Add</span></div>
+            <div class="grid-item" onclick="location.href='kyc.html'"><i class="fa-solid fa-id-card"></i><span>KYC & OTP</span></div>
+            <div class="grid-item" onclick="location.href='admin.html'"><i class="fa-solid fa-user-shield"></i><span>Admin & Security</span></div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="settings.html" class="nav-item"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+        <a href="notifications.html" class="nav-item"><i class="fa-solid fa-bell"></i><span>Alerts</span></a>
+        <a href="dashboard.html" class="nav-item active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a href="history.html" class="nav-item"><i class="fa-solid fa-chart-pie"></i><span>History</span></a>
+        <a href="profile.html" class="nav-item"><i class="fa-solid fa-user-gear"></i><span>Profile</span></a>
+    </nav>
+    <script src="script.js"></script>
+</body>
+</html>

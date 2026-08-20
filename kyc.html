@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYC & Security Verification</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="transfer-container">
+        <div class="transfer-header">
+            <i class="fa-solid fa-arrow-left" onclick="location.href='dashboard.html'"></i>
+            <h2>KYC & OTP Security</h2>
+        </div>
+
+        <div class="profile-details-box">
+            <p><strong>Identity Status:</strong> <span style="color:#2ecc71;">Tier-3 Verified</span></p>
+            <p><strong>Biometric Security:</strong> <span style="color:#ffd700;">Face ID / Fingerprint Enabled</span></p>
+            <p><strong>COT / Tax Compliance:</strong> <span style="color:#e74c3c;">Pending Clearance</span></p>
+        </div>
+
+        <div style="margin-top:20px;">
+            <h3>Request OTP Code</h3>
+            <p style="font-size:0.85rem; color:#aaa; margin-bottom:10px;">Required for international wire transfers and limit upgrades.</p>
+            <button class="btn-primary" onclick="alert('OTP Code 4982 sent to your registered phone & email.')">Generate OTP Token</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

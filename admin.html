@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin & Fraud Control Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="transfer-container">
+        <div class="transfer-header">
+            <i class="fa-solid fa-arrow-left" onclick="location.href='dashboard.html'"></i>
+            <h2>Admin Fraud & Security Portal</h2>
+        </div>
+
+        <div class="profile-details-box">
+            <p><strong>System Status:</strong> <span style="color:#2ecc71;">Operational (Secure SSL)</span></p>
+            <p><strong>Active Vault Lock:</strong> <span style="color:#ffd700;">Engaged (Trigger Freeze Active)</span></p>
+            <p><strong>Server Node:</strong> US-EAST-FIN-01</p>
+        </div>
+
+        <div style="margin-top:20px;">
+            <button class="btn-primary" onclick="prompt('Enter new 9-digit account number override:')">Override Account Number</button>
+            <button class="btn-danger" onclick="alert('All user transfer channels locked successfully.')" style="margin-top:10px;">Emergency Lock Account</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

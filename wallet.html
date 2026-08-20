@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallet Management - Santander Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="transfer-container">
+        <div class="transfer-header">
+            <i class="fa-solid fa-arrow-left" onclick="location.href='dashboard.html'"></i>
+            <h2>Wallet & Add Money</h2>
+        </div>
+        <div class="profile-card-center" style="margin-bottom:20px;">
+            <p style="color:#666; font-size:0.8rem;">ACTIVE 9-DIGIT ACCOUNT NUMBER</p>
+            <h3 id="walletAccNum" style="color:#004080; font-size:1.5rem; margin:5px 0;">612680367</h3>
+            <p style="font-size:0.85rem; color:#555;">Bank: Santander Bank (Global)</p>
+        </div>
+        <form onsubmit="addMoneyToWallet(event)">
+            <label>Funding Source</label>
+            <select>
+                <option>External Debit Card</option>
+                <option>Wire Transfer</option>
+            </select>
+            <label>Amount to Add ($)</label>
+            <input type="text" id="addAmountInput" placeholder="1,000.00" required>
+            <button type="submit" class="btn-primary" style="margin-top:15px;">Fund Wallet Now</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Card Issuance - Santander Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="transfer-container">
+        <div class="transfer-header">
+            <i class="fa-solid fa-arrow-left" onclick="location.href='dashboard.html'"></i>
+            <h2>Order Physical / Virtual ATM Card</h2>
+        </div>
+
+        <div class="card-preview-box">
+            <div class="atm-chip"></div>
+            <h4>SANTANDER BANK</h4>
+            <p class="card-num-preview">4716 •••• •••• 3124</p>
+            <div class="card-info-row">
+                <span>CARDHOLDER: <strong id="cardHolderName">************</strong></span>
+                <span>EXP: 10/28</span>
+            </div>
+        </div>
+
+        <form onsubmit="orderCard(event)" style="margin-top:20px;">
+            <label>Card Type</label>
+            <select id="cardType" style="width:100%; padding:12px; margin:10px 0; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.15); color:#fff; border-radius:10px;">
+                <option value="Visa Gold">Visa Gold International Debit</option>
+                <option value="Mastercard Platinum">Mastercard Platinum Credit</option>
+                <option value="Virtual Dollar Card">Virtual Web Dollar Card</option>
+            </select>
+
+            <label>Delivery Address / Branch Pickup</label>
+            <input type="text" placeholder="Enter delivery location or home address" required>
+
+            <button type="submit" class="btn-primary" style="margin-top:15px;">Submit Card Request</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

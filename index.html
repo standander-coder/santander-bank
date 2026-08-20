@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santander Bank - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <h2>Santander Bank</h2>
+        <p class="subtitle">Global Financial Services</p>
+        <div class="auth-tabs">
+            <button id="loginTab" class="active-tab" onclick="switchTab('login')">Login</button>
+            <button id="registerTab" onclick="switchTab('register')">Register</button>
+        </div>
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <input type="text" id="loginAccNo" placeholder="Account Number or Username" required>
+            <input type="password" id="loginPin" placeholder="4-Digit PIN" maxlength="4" required>
+            <button type="submit" class="btn-primary">Login to Account</button>
+        </form>
+        <form id="registerForm" class="hidden" onsubmit="handleRegister(event)">
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email Address" required>
+            <input type="text" id="regPhone" placeholder="Phone Number" required>
+            <input type="password" id="regPin" placeholder="Create 4-Digit PIN" maxlength="4" required>
+            <button type="submit" class="btn-primary">Create Account</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Transfer - Santander Bank</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="transfer-container">
+        <div class="transfer-header">
+            <i class="fa-solid fa-arrow-left" onclick="location.href='dashboard.html'"></i>
+            <h2 id="transferTitle">Secure Transfer</h2>
+        </div>
+        <form id="transferForm" onsubmit="triggerFreezeError(event)">
+            <label>Recipient Name / Email / ID</label>
+            <input type="text" id="recNameInput" placeholder="Enter Receiver Name or Email" required>
+            <label>Account / Destination Number</label>
+            <input type="text" id="recAccInput" placeholder="Account Number or Phone" required>
+            <label>Amount ($)</label>
+            <input type="number" id="transferAmount" placeholder="0.00" required>
+            <label>Narration / Description</label>
+            <input type="text" id="transferNarration" placeholder="Payment reference...">
+            <button type="submit" class="btn-primary" style="margin-top: 20px;">Proceed to Send</button>
+        </form>
+    </div>
+
+    <!-- Frozen Modal with Email Support Integration -->
+    <div id="freezeModal" class="modal hidden">
+        <div class="modal-content">
+            <i class="fa-solid fa-triangle-exclamation warning-icon"></i>
+            <h3>Account Restriction Notice</h3>
+            <p>Your transaction could not be completed. Your account requires a <strong>COT/Tax Code Verification</strong> or compliance clearance before outgoing transfers can proceed.</p>
+            <p class="support-hint">Please contact customer support immediately to lift this restriction.</p>
+            
+            <!-- Button to contact customer service directly via email -->
+            <button class="btn-primary" onclick="contactSupportEmail()" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); color:white; margin-top:10px;">
+                <i class="fa-solid fa-envelope"></i> Email Customer Support
+            </button>
+
+            <!-- Button to view receipt -->
+            <button class="btn-primary" onclick="proceedToReceipt()" style="margin-top:8px;">View Receipt</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Receipt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: white; padding: 20px;">
+    <div class="receipt-box">
+        <h2 style="text-align: center; color: #00768a;">Santander Bank</h2>
+        <p style="text-align: center; font-size: 0.8rem; color: #666;">Official Electronic Receipt</p>
+        <hr style="margin: 15px 0; border:0; border-top:1px dashed #ddd;">
+        <p><strong>Status:</strong> <span style="color: #e74c3c;">Pending / Frozen</span></p>
+        <p><strong>Reference ID:</strong> <span id="rcptRef">GAB-98421039</span></p>
+        <p><strong>Date:</strong> <span id="rcptDate"></span></p>
+        <hr style="margin: 15px 0; border:0; border-top:1px dashed #ddd;">
+        <p><strong>Sender:</strong> <span id="rcptSender">---</span></p>
+        <p><strong>Recipient:</strong> <span id="rcptReceiver">---</span></p>
+        <p><strong>Destination:</strong> <span id="rcptDest">Wire/PayPal/Zelle</span></p>
+        <p><strong>Amount:</strong> <span id="rcptAmount">$0.00</span></p>
+        <div style="margin-top: 30px; text-align: center;">
+            <button class="btn-primary" onclick="window.print()">Print / Save Receipt</button>
+            <button class="btn-danger" onclick="location.href='dashboard.html'" style="margin-top:10px;">Back to Dashboard</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
